@@ -1,3 +1,5 @@
 
 
 *** [[https://www.google.com/bookmarks/lookup?q=label:gentoo&hl=en][https://www.google.com/bookmarks/lookup?q=label:gentoo&hl=en]]
+
+- pdf book in arco is [[file:///home/thinkpad/Music/gentoo_lfs/][file:///home/thinkpad/Music/gentoo_lfs/]]
